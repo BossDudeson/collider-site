@@ -10,4 +10,4 @@ served from a GitHub Pages project path.
 ## Before launch
 
 - Confirm the registered office address and Instagram URL for the footer.
-- Provide the mailing list signup provider. The current controls are preview-only.
+- Test the MailerLite form with a Collider CIC email address and confirm that the signup appears in the Collider CIC updates group. Check the confirmation email if double opt-in is enabled.

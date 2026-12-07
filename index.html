@@ -25,11 +25,32 @@
     <div class="hero-content">
       <h1>Collider</h1>
       <p class="intro">A new digital arts hub in Salford — training, opportunities, and community work rooted in the city.</p>
-      <p id="mailing-list-note">Mailing list signups are coming soon.</p>
-      <div class="mailing-list" role="group" aria-label="Mailing list preview">
-        <label class="visually-hidden" for="email">Email address</label>
-        <input id="email" type="email" placeholder="your@email.com" readonly aria-describedby="mailing-list-note">
-        <button type="button" aria-disabled="true" aria-describedby="mailing-list-note">Join the mailing list</button>
+      <p id="mailing-list-note">Get updates from Collider CIC.</p>
+      <div id="mlb2-49613718" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49613718">
+        <div class="ml-form-embedWrapper embedForm">
+          <div class="ml-form-embedBody row-form">
+            <form class="mailing-list ml-block-form" aria-label="Collider CIC mailing list"
+                  aria-describedby="mailing-list-note" method="post" target="_blank"
+                  action="https://assets.mailerlite.com/jsonp/2853104/forms/206210008260543732/subscribe">
+              <div class="mailing-list-field ml-form-formContent">
+                <div class="ml-form-fieldRow ml-last-item">
+                  <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                    <label class="visually-hidden" for="email">Email address</label>
+                    <input id="email" name="fields[email]" class="form-control" type="email"
+                           autocomplete="email" placeholder="your@email.com" required>
+                  </div>
+                </div>
+              </div>
+              <input type="hidden" name="ml-submit" value="1">
+              <div class="ml-form-embedSubmit">
+                <button type="submit" class="primary">Join the mailing list</button>
+                <button type="button" class="loading" disabled style="display: none">Submitting…</button>
+              </div>
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+          <div class="row-success" role="status"></div>
+        </div>
       </div>
     </div>
   </main>
@@ -49,5 +70,16 @@
       </div>
     </div>
   </footer>
+  <script>
+    function ml_webform_success_49613718() {
+      const signup = document.getElementById('mlb2-49613718');
+      const status = signup.querySelector('.row-success');
+      signup.querySelector('.row-form').hidden = true;
+      status.textContent = 'Thanks for signing up. Check your inbox for a message from MailerLite.';
+      status.tabIndex = -1;
+      status.focus();
+    }
+  </script>
+  <script defer src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>
 </body>
 </html>
